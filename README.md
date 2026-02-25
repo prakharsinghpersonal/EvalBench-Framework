@@ -1,0 +1,1 @@
+# EvalBench-Framework\n\n**EvalBench: Automated LLM Grading Framework - ML evaluation framework utilizing LangSmith targeting LLM-as-a-judge patterns.**\n\n## Tech Stack\n- Python\n- LangSmith\n- Pytest\n- OpenAI API\n
